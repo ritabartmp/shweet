@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0B090D">
+  <meta name="robots" content="noindex, nofollow">
+  <title>two months of us ♡</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23321522'/%3E%3Cpath d='M16 24C3 15 10 6 16 12c6-6 13 3 0 12z' fill='%23F2C6D4'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <!-- Background: snow and stars are drawn on this canvas by script.js -->
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="floaters" aria-hidden="true">
+    <span style="--x:8%;  --d:19s; --delay:-3s;  --s:1rem">♡</span>
+    <span style="--x:86%; --d:23s; --delay:-12s; --s:1.3rem">♡</span>
+    <span style="--x:68%; --d:27s; --delay:-20s; --s:.85rem">♡</span>
+  </div>
+
+  <!-- ============ 1. LANDING ============ -->
+  <header class="hero" id="top">
+    <div class="moon" aria-hidden="true"></div>
+    <div class="frame" aria-hidden="true"><i>✦</i><i>✦</i><i>✦</i><i>✦</i></div>
+
+    <div class="hero__content">
+      <p class="eyebrow hero__in">a little winter story</p>
+      <!-- EDIT: main heading, date and subtitle -->
+      <h1 class="hero__title hero__in">two months <em>of us.</em></h1>
+      <p class="date hero__in"><time datetime="2026-12-24">December 24, 2026</time></p>
+      <p class="hero__subtitle hero__in">Two months ago, something beautiful became ours.</p>
+
+      <!-- EDIT: change data-months for a later anniversary (also change the fallback "02") -->
+      <div class="counter hero__in" data-months="2" role="img" aria-label="2 months together">
+        <span class="counter__digits" aria-hidden="true">02</span>
+        <span class="counter__label" aria-hidden="true">months together</span>
+      </div>
+
+      <div class="hero__in">
+        <button class="btn" id="openBtn" type="button">open your little surprise ♡</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="story">
+
+    <!-- ============ 2. LOVE LETTER ============ -->
+    <section class="section" id="letter" aria-labelledby="letterTitle" tabindex="-1">
+      <article class="letter reveal">
+        <span class="letter__seal" aria-hidden="true">♡</span>
+        <!-- EDIT: your love letter. Add his name after "my love" if you like. -->
+        <h2 class="letter__title" id="letterTitle">my love,</h2>
+        <p>Two months. It isn't a very long time on a calendar, but it has been a really special one to me, and I didn't want today to pass without telling you.</p>
+        <p>I'm so happy that we became officially us. I like knowing that you're my person and I'm yours, and I still smile about it more often than I'd probably admit.</p>
+        <p>What I appreciate most are the little things: our conversations, the memories we're collecting, the way just having you there can change the feeling of a whole day. You don't have to plan anything big. An ordinary day becomes a good one when I get to share some of it with you.</p>
+        <p>Thank you for your time, your attention and simply for being you. Out of all the ways our lives could have gone, I'm really grateful that our paths crossed.</p>
+        <p>I'm looking forward to more of this: more talking, more laughing, more places, more small moments we don't know about yet. I want to be there for them, and I want you there for mine.</p>
+        <p class="letter__sign">happy two months, my favourite person. ♡</p>
+      </article>
+    </section>
+
+    <!-- ============ 3. MEMORIES ============ -->
+    <section class="section" aria-labelledby="memoriesTitle">
+      <div class="heading reveal">
+        <p class="eyebrow">our scrapbook</p>
+        <h2 id="memoriesTitle">little moments, <em>big feelings.</em></h2>
+      </div>
+
+      <!--
+        HOW TO ADD PHOTOS
+        1. Make a folder called "photos" next to index.html.
+        2. Put your pictures in it (memory-1.jpg, memory-2.jpg, ...).
+        3. In each card below, remove the comment marks around the <img> line.
+        The photo covers the placeholder automatically. Portrait photos (4:5) fit best.
+        Write a short description in alt="".
+      -->
+      <div class="memories">
+        <figure class="memory reveal" style="--tilt:-2deg">
+          <div class="memory__photo">
+            <span class="memory__placeholder">✦<small>photo one</small></span>
+            <!-- PHOTO 1: <img src="photos/memory-1.jpg" alt="Us"> -->
+          </div>
+          <figcaption>one of my favourite little moments.</figcaption>
+        </figure>
+
+        <figure class="memory reveal" style="--tilt:1.5deg">
+          <div class="memory__photo">
+            <span class="memory__placeholder">♡<small>photo two</small></span>
+            <!-- PHOTO 2: <img src="photos/memory-2.jpg" alt="Us"> -->
+          </div>
+          <figcaption>a memory I want to keep.</figcaption>
+        </figure>
+
+        <figure class="memory reveal" style="--tilt:-1deg">
+          <div class="memory__photo">
+            <span class="memory__placeholder">✧<small>photo three</small></span>
+            <!-- PHOTO 3: <img src="photos/memory-3.jpg" alt="Us"> -->
+          </div>
+          <figcaption>just another reason to smile.</figcaption>
+        </figure>
+
+        <figure class="memory reveal" style="--tilt:2deg">
+          <div class="memory__photo">
+            <span class="memory__placeholder">☾<small>photo four</small></span>
+            <!-- PHOTO 4: <img src="photos/memory-4.jpg" alt="Us"> -->
+          </div>
+          <figcaption>my favourite kind of ordinary.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ 4. ENVELOPE ============ -->
+    <section class="section" aria-labelledby="surpriseTitle">
+      <div class="heading reveal">
+        <p class="eyebrow">sealed with care</p>
+        <h2 id="surpriseTitle">something <em>just for you.</em></h2>
+      </div>
+
+      <div class="envelope-wrap reveal">
+        <button class="envelope" id="envelope" type="button" aria-expanded="false" aria-controls="secret" aria-label="Open the sealed envelope">
+          <span class="envelope__back"></span>
+          <span class="envelope__flap"></span>
+          <span class="envelope__note" id="secret" aria-hidden="true">
+            <!-- EDIT: the hidden message -->
+            <span>if I could choose one little thing again, I'd still choose the moment our story began.</span>
+          </span>
+          <span class="envelope__front"></span>
+          <span class="envelope__seal">♡</span>
+        </button>
+        <p class="hint" id="envelopeHint">tap the seal to open</p>
+        <p class="sr-only" id="announce" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- ============ 5. HAPPINESS BUTTON ============ -->
+    <section class="section section--small">
+      <div class="reveal center">
+        <p class="eyebrow">in case you need it</p>
+        <button class="btn btn--ghost" id="joyBtn" type="button">click for a little happiness ♡</button>
+      </div>
+    </section>
+
+    <!-- ============ 6. CLOSING ============ -->
+    <footer class="finale">
+      <div class="finale__moon" aria-hidden="true"></div>
+      <div class="finale__stars" aria-hidden="true"></div>
+      <div class="finale__content reveal">
+        <!-- EDIT: closing words -->
+        <h2>and this is only <em>the beginning.</em></h2>
+        <p>Here's to more late-night conversations, silly moments, little adventures, and memories we haven't made yet.</p>
+        <p class="finale__sign">always your girl, ♡</p>
+        <p class="date"><time datetime="2026-12-24">December 24, 2026</time></p>
+      </div>
+      <svg class="hills" viewBox="0 0 1440 180" preserveAspectRatio="none" aria-hidden="true">
+        <path class="hills__far" d="M0 100C220 30 420 60 650 110S1150 40 1440 80V180H0Z"/>
+        <path class="hills__near" d="M0 150C300 90 520 180 820 140S1250 100 1440 140V180H0Z"/>
+      </svg>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
